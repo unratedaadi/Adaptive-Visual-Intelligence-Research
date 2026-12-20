@@ -5,6 +5,7 @@ Four research codebases for industrial inspection and satellite monitoring.
 | Directory | Project |
 |---|---|
 | `defect` | PatchCore and EfficientAD |
+| `adaptive_edge_cloud` | Adaptive HTTP inference and controlled network experiments |
 | `flood` | Few-shot flood segmentation |
 | `drought` | Vegetation stress detection |
 | `wildfire` | Burned-area mapping |
