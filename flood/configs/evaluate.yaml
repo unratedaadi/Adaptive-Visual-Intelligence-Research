@@ -1,0 +1,9 @@
+manifest: data/manifest.csv
+checkpoint: outputs/unet/best.pt
+output_dir: outputs/evaluation
+split: test
+device: auto
+batch_size: 8
+ignore_index: 255
+band_indices: [1, 2]
+normalization: identity

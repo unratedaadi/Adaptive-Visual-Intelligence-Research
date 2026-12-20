@@ -1,0 +1,14 @@
+manifest: data/manifest.csv
+checkpoint: outputs/unet/best.pt
+output_dir: outputs/fewshot
+target_split: test
+shots: [1, 5, 10, 25]
+seeds: [11, 22, 33, 44, 55]
+batch_size: 4
+include_head_finetune: true
+finetune_steps: 20
+finetune_lr: 0.001
+ignore_index: 255
+band_indices: [1, 2]
+normalization: identity
+device: auto

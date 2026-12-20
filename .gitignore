@@ -1,0 +1,11 @@
+.DS_Store
+.venv*/
+__pycache__/
+*.pyc
+.env*
+.cache/
+data/raw/
+data/processed/
+models/runs/
+pre_trained/
+outputs/

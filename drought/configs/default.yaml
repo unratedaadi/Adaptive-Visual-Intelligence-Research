@@ -1,0 +1,10 @@
+project: DroughtScope AI
+classes: {healthy: 0, stress: 1, severe_degradation: 2, ignore: 255}
+bands: [B2, B3, B4, B8, B11, B12]
+target_grid: 10m
+swir_resampling: bilinear
+cloud_mask_required: true
+seed: 42
+few_shot: {shots: [1, 5, 10, 25, 50], seeds: [11, 22, 33, 44, 55]}
+metrics: [iou, dice, precision, recall, boundary_f1, calibration, area_error]
+

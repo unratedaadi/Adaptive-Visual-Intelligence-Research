@@ -1,0 +1,17 @@
+seed: 42
+image_size: 256
+batch_size: 8
+num_workers: 4
+accelerator: auto
+threshold_selection: validation_fpr
+target_false_reject_rate: 0.01
+metrics:
+  - image_auroc
+  - pixel_auroc
+  - aupro
+  - false_rejection_rate
+  - missed_defect_rate
+  - latency_ms
+  - throughput_per_second
+  - peak_rss_mb
+  - checkpoint_size_mb

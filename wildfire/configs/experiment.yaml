@@ -1,0 +1,21 @@
+seed: 17
+data:
+  root: data/processed
+  chip_size: 256
+  bands: [B2, B3, B4, B8, B11, B12]
+  inputs: [pre, post, dnbr]
+  label_ignore_value: 255
+split:
+  strategy: fire_event
+  manifest: data/splits/events.csv
+few_shot:
+  shots: [1, 5, 10]
+  support_seeds: [11, 23, 37, 51, 79]
+training:
+  model: unet
+  epochs: 50
+  batch_size: 8
+  learning_rate: 0.0003
+evaluation:
+  threshold: 0.5
+  metrics: [iou, dice, precision, recall, boundary_f1, area_error_ha]
